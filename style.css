@@ -1,0 +1,533 @@
+/* ========================================================================= */
+/* === PALETA E ESTILO GERAL (vintage premium) === */
+/* ========================================================================= */
+:root{
+  --vermelho-principal:#96051d;
+  --vermelho-vinho:#8B0000;
+  --branco:#FFFFFF;
+  --preto-texto:#333333;
+  --papel:#f4efe2;
+  --marrom:#7a5a3a;
+  --cinza-claro:#f8f8f8;
+  --sombra: rgba(0,0,0,0.12);
+}
+
+/* Reset simples */
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Lora', serif;
+  background: var(--papel);
+  color:var(--preto-texto);
+  -webkit-font-smoothing:antialiased;
+}
+.container{max-width:1200px;margin:0 auto;padding:40px 20px}
+
+/* Header / menu (posicionado depois do home, mas estilizado) */
+.site-header{background:var(--branco);border-top:4px solid var(--marrom);box-shadow:0 6px 18px var(--sombra)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.site-title{font-family:'Josefin Sans',sans-serif;color:var(--marrom);font-weight:700}
+.site-nav a{margin-left:18px;text-decoration:none;color:var(--marrom);font-weight:700}
+
+/* Seções */
+section{padding:60px 0;}
+
+/* Home */
+.secao-vermelho-principal{background:var(--vermelho-principal);color:var(--branco)}
+.secao-vermelho-vinho{background:var(--vermelho-vinho);color:var(--branco)}
+.secao-branca{background:var(--branco);color:var(--preto-texto)}
+
+.home-content{
+  display:flex;
+  flex-direction:column; /* empilha itens (foto acima do título) */
+  justify-content:center;
+  align-items:center;
+  gap:18px; /* espaço entre foto / título / texto */
+  text-align:center;
+}
+
+/* NOVO: estilos para a seção de menu com ícones minimalistas */
+.menu-section { padding: 40px 0; }
+.menu-container { text-align:center; }
+.menu-grid {
+  display:flex;
+  justify-content:center;
+  gap:28px;
+  align-items:center;
+  margin-top:18px;
+}
+.menu-item {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+  width:120px;
+  text-decoration:none;
+  color:var(--marrom);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.menu-item:focus, .menu-item:hover { transform:translateY(-6px); box-shadow:0 10px 20px rgba(0,0,0,0.12); }
+.menu-icon{
+  width:96px; height:96px; border-radius:20px; display:flex; align-items:center; justify-content:center;
+  font-size:36px; background:var(--branco); border:1px solid rgba(0,0,0,0.06);
+}
+.menu-label{font-size:0.95rem; color:var(--marrom); font-weight:700}
+.hero-grid{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:24px;align-items:center}
+.hero-photo{height:300px;border-radius:8px;overflow:hidden;border:6px solid rgba(255,255,255,0.12);box-shadow:0 8px 30px rgba(0,0,0,0.25)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-text{padding:6px 18px;text-align:center}
+
+/* Foto de destaque circular usada no topo */
+.foto-destaque{
+  /* tamanho reduzido para harmonia: até 300px, usa porcentagem da viewport em telas menores */
+  width: min(300px, 32vw);
+  height: min(300px, 32vw);
+  max-width: 300px;
+  max-height: 300px;
+  border-radius:50%;
+  margin:0 auto 26px auto;
+  overflow:hidden;
+  border:6px solid var(--branco);
+  box-shadow:0 12px 30px rgba(0,0,0,0.35);
+  background:#efe8e2;
+}
+.foto-img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Garantir espaçamento do título quando a foto estiver acima */
+.titulo{margin:0 0 6px 0;padding:0}
+.adlery{font-family:'cursive','Times New Roman',serif;font-size:36px;letter-spacing:2px;color:var(--branco)}
+.texto{font-size:1.05rem;color:rgba(255,255,255,0.95);margin-top:12px;line-height:1.5}
+.botao-principal{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:30px;background:var(--branco);color:var(--vermelho-principal);text-decoration:none;font-weight:700}
+
+/* Botão Voltar */
+.botao-voltar{display:inline-block;padding:10px 16px;margin-top:20px;border-radius:6px;background:var(--vermelho-principal);color:var(--branco);text-decoration:none;font-weight:700;transition:background 0.3s ease, transform 0.2s ease}
+.botao-voltar:hover{background:var(--vermelho-vinho);transform:translateY(-2px)}
+
+/* Botão Adicionar */
+.botao-adicionar{padding:10px 16px;border-radius:6px;background:var(--vermelho-principal);color:var(--branco);border:none;font-weight:700;cursor:pointer;transition:background 0.3s ease, transform 0.2s ease;font-family:'Josefin Sans',sans-serif}
+.botao-adicionar:hover{background:var(--vermelho-vinho);transform:translateY(-2px)}
+
+/* Foto em destaque - As Mais */
+.asmais-destaque {
+  width: 90%;
+  max-width: 1000px;
+  aspect-ratio: 16 / 8;
+  margin: 30px auto 50px auto;
+  text-align: center;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+  border: 6px solid rgba(255,255,255,0.15);
+  transition: transform .3s ease;
+}
+
+.asmais-destaque:hover {
+  transform: scale(1.01);
+}
+
+.asmais-destaque img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.envelopes-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.envelope {
+  width: 400px;
+  height: 280px;
+  background: #e8dfc9; /* creme */
+  position: relative;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform .4s ease;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.envelope:hover {
+  transform: scale(1.05);
+}
+
+/* Aba de cima */
+.envelope-top {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #f3ead7;
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+  transform-origin: top;
+  transition: transform .7s ease;
+}
+
+/* Selo */
+.seal {
+  position: absolute;
+  top: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #8b0000;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 30px;
+  z-index: 5;
+  box-shadow: 0 6px 10px rgba(0,0,0,.5);
+  transition: opacity .4s ease;
+}
+
+/* Conteúdo interno */
+.letter-content {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  background: #fffaf0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-size: 16px;
+  transition: top .7s ease;
+  border-radius: 6px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.letter-text {
+  line-height: 1.6;
+  color: #d4af37;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.letter-photos {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.letter-photos img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 2px solid #8b0000;
+}
+
+/* Abrindo */
+.envelope.open .envelope-top {
+  transform: rotateX(180deg);
+}
+
+.envelope.open .seal {
+  opacity: 0;
+}
+
+.envelope.open .letter-content {
+  top: 25px;
+}
+
+
+/* Estado aberto */
+.envelope.open .envelope-top { transform: rotateX(180deg); }
+.envelope.open .seal { opacity: 0; }
+.envelope.open .letter-content { top: 25px; }
+
+/* Video */
+.video-player{max-width:920px;margin:24px auto;padding-bottom:56.25%;position:relative;height:0}
+.video-player iframe{position:absolute;left:0;top:0;width:100%;height:100%;border-radius:8px}
+
+/* Foto Volleyball */
+.volleyball-photo {
+  max-width: 380px;
+  width: 380px;
+  height: 380px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.volleyball-photo img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  border: 6px solid #ffffff;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  object-fit: cover;
+}
+
+/* ================= BIBLIOTECA (VINTAGE) ================= */
+.biblioteca-section{padding-top:48px;padding-bottom:80px}
+.prateleiras-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fill, minmax(170px, 1fr));
+  gap:20px;
+  align-items:start;
+  margin:18px 0;
+  padding:18px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(250,245,238,0.95));
+  border-radius:12px;
+  box-shadow:0 8px 28px rgba(0,0,0,0.08);
+  border:1px solid rgba(120,90,60,0.07);
+  /* Permite crescer infinitamente */
+  max-width:none;
+  width:100%;
+  min-height:auto;
+}
+
+/* livro cartão */
+.book-card{
+  background:linear-gradient(180deg,#fff,#fbf7ef);
+  padding:12px;border-radius:8px;cursor:pointer;border:1px solid rgba(0,0,0,0.04);
+  box-shadow:0 6px 14px rgba(0,0,0,0.08); display:flex;flex-direction:column;
+  position:relative;
+  transition:all 0.2s ease;
+}
+.book-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 10px 24px rgba(0,0,0,0.15);
+}
+.book-card.dragging{
+  opacity:0.5;
+  transform:scale(0.95);
+}
+.book-card[draggable="true"]{
+  cursor:grab;
+}
+.book-card[draggable="true"]:active{
+  cursor:grabbing;
+}
+
+/* botão remover */
+.delete-book-btn{
+  position:absolute;
+  top:6px;
+  right:6px;
+  background:var(--vermelho-principal);
+  color:white;
+  border:none;
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  cursor:pointer;
+  font-size:14px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  transition:opacity 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+.book-card:hover .delete-book-btn{
+  opacity:1;
+}
+.delete-book-btn:hover{
+  background:var(--vermelho-vinho);
+  transform:scale(1.1);
+}
+
+.cover{
+  width:100%;height:220px;background-size:cover;background-position:center;border-radius:6px;border:1px solid #ddd;
+}
+.book-title{margin:10px 0 6px 0;font-weight:700;color:var(--marrom)}
+.book-meta{font-size:0.9rem;color:#7a5a3a}
+
+/* formulário adicionar */
+.utility-corner{padding:22px 16px;border-radius:8px;background:var(--cinza-claro);display:flex;flex-direction:column;align-items:center}
+.form-grid{display:grid;grid-template-columns:1fr;gap:12px;width:100%;max-width:100%;padding:0 10px}
+.input-livro, textarea.input-livro{padding:12px;border-radius:6px;border:1px solid rgba(120,90,60,0.12);background:#fff;font-size:0.95rem;width:100%;box-sizing:border-box;font-family:'Lora', serif}
+
+/* Container para colar imagens */
+.image-paste-area{
+  border:2px dashed #d4c3a3;
+  border-radius:8px;
+  padding:16px;
+  background:rgba(248, 248, 248, 0.7);
+  transition:all 0.3s ease;
+  text-align:center;
+  width:100%;
+  box-sizing:border-box;
+}
+.image-paste-area:hover, .image-paste-area.dragover{
+  border-color:var(--vermelho-principal);
+  background:rgba(150, 5, 29, 0.08);
+  transform:scale(1.01);
+}
+
+.form-actions{display:flex;align-items:center;gap:12px;justify-content:center;width:100%}
+
+/* review layout */
+.review-content{padding-top:20px;padding-bottom:60px}
+.review-header{display:flex;gap:20px;align-items:flex-start}
+.cover-large{width:180px;height:260px;background-size:cover;background-position:center;border-radius:6px;border:1px solid #ddd}
+.review-body{flex:1}
+.review-body h2{color:var(--marrom);margin-top:0}
+.rating{font-size:18px;color:#a67c52;margin-bottom:8px}
+
+/* comentarios */
+.comment-bubble{background:#fffaf0;padding:12px 14px;border-radius:12px;margin:10px 0;box-shadow:0 3px 10px rgba(0,0,0,0.06);border-left:4px solid var(--marrom)}
+.delete-comment{background:transparent;border:none;color:#b55;cursor:pointer;font-weight:700;margin-left:10px}
+
+/* estrelas */
+.stars{font-size:28px;cursor:pointer;color:#e8dfc9;transition:all 0.2s ease}
+.stars span{transition:color 0.2s ease}
+.stars .on{color:#ff4444;text-shadow:0 0 8px rgba(255, 68, 68, 0.6)}
+.stars span:hover{transform:scale(1.1)}
+
+/* footer */
+.site-footer{padding:18px 0;text-align:center;color:#6b4f3a;background:transparent}
+
+/* responsivo */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:14px}
+  .review-header{flex-direction:column;align-items:flex-start}
+  .prateleiras-container{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+}
+
+/* Classe utilitária para esconder seções (usada pela navegação JS) */
+.hidden-section { display: none !important; }
+
+/* SINGING SECTION */
+#singing-section {
+  padding: 40px;
+  text-align: center;
+  background: #fffaf0;
+  border-top: 3px solid #8b0000;
+}
+
+.title-singing {
+  font-size: 32px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  font-family: "Playfair Display", serif;
+  color: #8b0000;
+}
+
+/* GRID DOS VIDEOS */
+.video-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.video-card {
+  width: 320px;
+  height: 200px;
+  border-radius: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .4s ease, box-shadow .4s ease;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+.video-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 26px rgba(0,0,0,0.35);
+}
+
+.video-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* EXPANSÃO com transição suave e posicionamento fixed */
+.video-card.expanded {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 90vw;
+  height: 85vh;
+  max-width: 1200px;
+  max-height: 700px;
+  z-index: 1000;
+  transform: translate(-50%, -50%);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  transition: all .5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.video-card.expanded video {
+  width: 100%;
+  height: 100%;
+}
+
+/* CAIXA PARA ESCREVER */
+.singing-textbox {
+  width: 90%;
+  height: 200px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #8b0000;
+  font-size: 17px;
+  resize: none;
+  background: #fff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  font-family: "Segoe UI", sans-serif;
+  white-space: pre-line;
+}
+
+/* Mensagem de texto na seção Singing */
+.singing-message {
+  font-size: 18px;
+  font-family: "Lora", serif;
+  color: #8b0000;
+  text-align: center;
+  font-style: italic;
+  margin-top: 30px;
+  margin-bottom: 0;
+  line-height: 1.6;
+  padding: 20px;
+  background: rgba(255, 250, 240, 0.8);
+  border-radius: 8px;
+  border-left: 4px solid #8b0000;
+}
+
+/* Backdrop overlay quando vídeo é expandido */
+#singing-section.video-expanded {
+  position: relative;
+}
+
+#singing-section.video-expanded::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 999;
+  backdrop-filter: blur(4px);
+  animation: fadeIn .3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Fechar vídeo expandido com ESC ou clique fora */
+.video-card.expanded {
+  cursor: grab;
+}
+
+.video-card.expanded:active {
+  cursor: grabbing;
+}

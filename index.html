@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>A Portrait of You — Site Completo</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- apontar para o styles.css no diretório pai e bust de cache -->
+  <link rel="stylesheet" href=style.css>
+</head>
+<body>
+
+  <!-- HOME (PRIMEIRO, ESTÁTICO) -->
+  <section id="home" class="secao-vermelho-principal">
+    <div class="parallax-overlay"></div>
+    <div class="container home-content">
+      <!-- Foto de destaque (o 'jeitinho' que você pediu) -->
+  <div class="foto-destaque" aria-hidden="false">
+        <img
+     src="imagem/Foto de destaque.jpeg"
+     alt="Foto de destaque"
+     class="foto-img">
+      </div>
+
+      <h1 class="titulo adlery">A Portrait of You</h1>
+
+      <p class="texto lora-italico">
+        You’re the kind of person everyone wants around: fun, light, full of laughter, someone who brightens any room. And even when the world seemed to fall apart, you stood strong — like a rock. We love you so, so much. We made this with all our heart and truth. May you never forget how deeply you are loved and how important you are to all of us.
+      </p>
+
+  <a href="#" id="goToMenu" class="botao-principal josefin-sans" data-target="menu">Now you’ll see yourself through the way we see you. <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- MENU (DEPOIS DO HOME) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h2 class="site-title">A Portrait of You</h2>
+      </div>
+      <nav class="site-nav">
+  <a href="#home">Home</a>
+  <a href="#volleyball">Volleyball</a>
+  <a href="#singing-section">Singing</a>
+        <a href="#bookshelf">Biblioteca</a>
+        <a href="#tribute">Our Tribute</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- MENU PRINCIPAL: ícones minimalistas que navegam para as seções -->
+    <section id="menu" class="secao-branca menu-section">
+      <div class="container menu-container">
+        <h2 class="titulo adlery" style="color:var(--vermelho-principal);">Your Universe</h2>
+        <div class="menu-grid" role="navigation" aria-label="Menu do site">
+          <a href="#" class="menu-item" data-target="volleyball" title="Volleyball">
+            <div class="menu-icon">🏐</div>
+            <div class="menu-label josefin-sans">Volleyball</div>
+          </a>
+
+          <a href="#" class="menu-item" data-target="singing-section" title="Singing">
+            <div class="menu-icon">🎤</div>
+            <div class="menu-label josefin-sans">Singing</div>
+          </a>
+
+          <a href="#" class="menu-item" data-target="bookshelf" title="Library">
+            <div class="menu-icon">📚</div>
+            <div class="menu-label josefin-sans">Library</div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- TRIBUTE (cartas) -->
+    <section id="tribute" class="secao-vermelho-principal">
+      <div class="container">
+        <h2 class="titulo adlery">Our Tribute</h2>
+        <p class="subtitulo lora">Um breve recadinho das mais-mais.</p>
+
+        <div class="asmais-destaque">
+          <img src="imagem/asmais.jpeg" alt="As Mais - Foto em Destaque">
+        </div>
+
+        <div class="envelopes-container">
+
+  <!-- Carta 1 -->
+  <div class="envelope" onclick="openCard(this)">
+    <div class="envelope-top"></div>
+    <div class="seal">🌿</div>
+
+    <div class="letter-content">
+      <div class="letter-text">
+        Bom… não existem palavras suficientes pra explicar o que você é pra mim. Você é, literalmente, uma das pessoas mais importantes da minha vida. Você é a minha pessoa. Eu te amo muito, muito, muito mesmo. Dri, quando o mundo tá desabando, somos nós duas segurando tudo juntas. E você pode ter certeza absoluta: eu sempre vou estar aqui por você. Sempre. Você pode contar comigo em qualquer momento, porque você é a minha pessoa. Eu te amo demais. E eu quero que você aproveite esse aniversário de verdade. Esse site foi pensado com todo o carinho do mundo, porque eu sei que você vai amar. Ele é muito você. Ele representa quem você é, não só pra mim, mas pras meninas também. E, cara… você é uma menina INCRÍVEL. De verdade. Continua sendo essa pessoa maravilhosa que você é. Não deixa ninguém te magoar, não deixa opinião dos outros te derrubar. Você é forte, é luz, é intensidade. E tem uma coisa que eu nunca posso esquecer e você também não: Deus colocou a gente juntas no momento certo. Então não esquece do amor de Deus na sua vida, tá? Ele cuida. Ele guia. Ele une. E Ele uniu a gente. Eu te amo irmãzinha ❤️
+      </div>
+
+      <div class="letter-photos">
+        <img src="imagem/lele1.jpeg">
+        <img src="imagem/lele2.jpeg">
+        <img src="imagem/lele3.jpeg">
+      </div>
+    </div>
+  </div>
+
+  <!-- Carta 2 -->
+  <div class="envelope" onclick="openCard(this)">
+    <div class="envelope-top"></div>
+    <div class="seal">🌿</div>
+
+    <div class="letter-content">
+      <div class="letter-text">
+        Bom, o que falar da Drieni? Amiga, amo a nossa amizade, que ela seja eterna enquanto durar, mas que por favor dure a vida inteira. Desejo que você conquiste tudo que deseja, sua casinha, uma ninja p nós sair pilotando sem destino por ai, muita grana p gente viajar muito e conhecer muitos gatinhos europeus, nossa tão sonhada viagem p vienna com o grupinho todo.. enfim, que papai do céu esteja sempre te guiando e iluminando seus passos, continue brilhando e encantando a todos por onde passa, estarei sempre aqui, pode contar comigo. Te amo muito muito, mo 🤍
+      </div>
+
+      <div class="letter-photos">
+        <img src="imagem/mari1.jpeg">
+        <img src="imagem/mari2.jpeg">
+        <img src="imagem/mari3.jpeg">
+      </div>
+    </div>
+  </div>
+
+  <!-- Carta 3 -->
+  <div class="envelope" onclick="openCard(this)">
+    <div class="envelope-top"></div>
+    <div class="seal">🌿</div>
+
+    <div class="letter-content">
+      <div class="letter-text">
+        Happy birthday honey🩷
+
+Dri, voce é uma pessoa muito especial, voce tem uma luz que ninguem pode apagar, voce é uma amiga maravilhosa e eu te amo muito, se precisar de mim sabe que pode me chamar, fica com Deus. kisses and byeee🩷
+      </div>
+
+      <div class="letter-photos">
+        <img src="imagem/lelet1.jpeg">
+        <img src="imagem/lelet2.jpeg">
+        <img src="imagem/lelet3.jpeg">
+      </div>
+    </div>
+  </div>
+
+</div>
+        <a href="#menu" class="botao-voltar josefin-sans"><i class="fas fa-chevron-left"></i> Voltar ao Menu</a>
+      </div>
+    </section>
+
+    <!-- VOLLEYBALL (SEPARADO) -->
+    <section id="volleyball" class="secao-vermelho-vinho">
+      <div class="container">
+        <h2 class="titulo adlery">Volleyball Zone</h2>
+        <p class="subtitulo lora">This photo couldn't be missing, right? It's wonderful!</p>
+
+        <div class="volleyball-photo">
+          <img src="imagem/volei.jpeg" alt="Volleyball Photo">
+        </div>
+
+        <p class="texto lora">Well, it’s impossible to talk about you without mentioning how important volleyball has been in your life. Every time you talk about the sport, your eyes light up in a different way it’s clear how much it means to you.Volleyball is a part of you, something that shaped who you are, and I love seeing how passionate you are about it.And it wasn’t just volleyball you’ve explored other sports, challenges, and new experiences, always with courage.Do you remember our saying? “If you say it, you have to do it.”Those photos over there show a version of you that only a few people truly know and that makes them even more special.Look at that photo and never forget: how loved you are, how special you are, and how strong you are Take more risks.Believe in yourself a little more every day.
+ And of course, always pray, ask God for wisdom, for care, and for direction in every step you take.
+Keep shining.
+You were made for great things. ✨
+</p>
+        <a href="#menu" class="botao-voltar josefin-sans"><i class="fas fa-chevron-left"></i> Voltar</a>
+      </div>
+    </section>
+
+    <!-- SINGING (SEPARADO) -->
+    <section id="singing-section" class="secao-branca">
+      <div class="container">
+        <h2 class="title-singing">Singing 🎤</h2>
+
+        <div class="video-grid">
+
+          <!-- Vídeo 1 -->
+          <div class="video-card" onclick="expandVideo(this)">
+            <video controls>
+              <source src="video/video1.mp4">
+            </video>
+          </div>
+
+          <!-- Vídeo 2 -->
+          <div class="video-card" onclick="expandVideo(this)">
+            <video controls>
+              <source src="video/video2.mp4">
+            </video>
+          </div>
+
+          <!-- Vídeo 3 -->
+          <div class="video-card" onclick="expandVideo(this)">
+            <video controls>
+              <source src="video/video3.mp4">
+            </video>
+          </div>
+
+        </div>
+
+        <p class="singing-message">I couldn’t leave out a part about your singing, because that’s who you are.
+In everything you do, you’re always singing.
+If you’re taking a shower, you’re singing.
+If you’re cooking, you’re singing.
+If you’re walking down the street, you’re singing.
+Whatever you’re doing, you’re always singing.
+And your voice… wow. You have the most beautiful voice I’ve ever heard, truly incredible, like an angel’s voice. Your voice is simply perfect. Please, keep making TikTok videos, keep posting, keep going. Don’t give up. Move forward. Stop being afraid, take a leap, sing, publish. Because you are amazing. You shine so, so much. You’re unstoppable.</p>
+
+      </div>
+    </section>
+
+    <!-- BOOKSHELF (BIBLIOTECA INTEGRADA, ESTÉTICA VINTAGE) -->
+    <section id="bookshelf" class="secao-branca biblioteca-section">
+      <div class="container">
+        <h2 class="titulo adlery">The Bookshelf</h2>
+        <p class="subtitulo lora">A personal library space where you can register the books you've completed and express your reflections and critiques.</p>
+
+        <div style="text-align:center;margin-bottom:20px;padding:10px;border-bottom:2px solid var(--marrom);font-size:1.1rem;color:var(--marrom);font-weight:700;font-family:'Josefin Sans',sans-serif;letter-spacing:1px;">
+          <span style="font-size:1.3em;">📚</span> <span id="bookCount">0</span> livro<span id="pluralForm">s</span> na prateleira
+        </div>
+
+        <div id="prateleiras" class="prateleiras-container" aria-live="polite"></div>
+
+        <hr class="divisor-vermelho">
+
+        <div class="utility-corner">
+          <h3 class="subtitulo-utility lora">Adicionar uma nova história</h3>
+
+          <div class="form-grid">
+            <input id="novoTitulo" class="input-livro josefin-sans" type="text" placeholder="📖 Título do livro" autofocus>
+            <input id="novoAutor" class="input-livro josefin-sans" type="text" placeholder="✍️ Autor">
+            <textarea id="novaDescricao" class="input-livro josefin-sans" rows="2" placeholder="💭 Breve descrição (opcional)"></textarea>
+            
+            <div id="imagePasteArea" class="image-paste-area">
+              <p style="color:#999;margin:0;font-size:0.85rem;">📸 Cole imagem aqui (Ctrl+V) ou arraste | Ou link (https://...)</p>
+              <input id="novaCapa" class="input-livro josefin-sans" type="text" placeholder="https://exemplo.com/livro.jpg" style="margin-top:8px;font-size:0.9rem;">
+              <canvas id="imageCanvas" style="display:none;"></canvas>
+              <img id="previewImage" style="display:none;max-width:80px;max-height:120px;border-radius:4px;margin-top:8px;">
+            </div>
+            
+            <div class="form-actions">
+              <button id="btnAdicionarLivro" class="botao-adicionar josefin-sans"><i class="fas fa-plus-circle"></i> Adicionar Livro</button>
+            </div>
+          </div>
+        </div>
+
+        <a href="#menu" class="botao-voltar josefin-sans"><i class="fas fa-chevron-left"></i> Voltar</a>
+      </div>
+    </section>
+
+    <!-- REVIEW (SEÇÃO SEPARADA PREENCHIDA PELO JS) -->
+    <section id="review" class="secao-branca review-page">
+      <div class="container review-content" id="reviewContent">
+        <!-- conteúdo injetado por script.js -->
+        <a href="#bookshelf" class="botao-voltar josefin-sans"><i class="fas fa-chevron-left"></i> Voltar para a Prateleira</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Feito com ♥ — Para <strong>dri</strong>.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
